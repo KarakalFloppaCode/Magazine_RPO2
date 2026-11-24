@@ -22,6 +22,9 @@ void AddProduct();
 void removeProduct();
 void changePrice();
 
+void changeStorage();
+void AddItemProduct();
+
 
 
 #endif // !_STORAGE_HPP_

@@ -4,6 +4,7 @@
 #include <string>
 #include <Windows.h>
 #include <iomanip>
+#include <cwctype>
 
 void Getline(std::wstring& str, wchar_t ch = L'\n');
 template <class ArrType>
@@ -21,5 +22,20 @@ inline void Err()
 }
 
 bool isNumber(const std::wstring& str);
+bool isNotName(const std::wstring& str, std::wstring* nameArr, size_t arrSize);
+
+template <class ArrType>
+void ArrPushBack(ArrType*& arr, size_t arrSize)
+{
+	arrSize++;
+	ArrType* temp = new ArrType[arrSize]{};
+	for (size_t i = 0; i < arrSize - 1; i++)
+	{
+		temp[i] = arr[i];
+	}
+	std::swap(arr, temp);
+	delete[]temp;
+}
+
 
 #endif // !_SERVISEFUNCTION_HPP_

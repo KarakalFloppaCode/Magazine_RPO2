@@ -87,6 +87,7 @@ void SuperAdminMenu()
 		std::wcout << L"6 - Редактировать склад\n";
 		std::wcout << L"7 - Редактировать сотрудников\n";
 		std::wcout << L"8 - Показать прибыль\n";
+		std::wcout << L"9 - Поставщик\n";
 		std::wcout << L"0 - Выход\n";
 		std::wcout << L"Ввод: ";
 		Getline(choose);
@@ -113,13 +114,17 @@ void SuperAdminMenu()
 		}
 		else if (choose == L"6")
 		{
-
+			changeStorage();
 		}
 		else if (choose == L"7")
 		{
 
 		}
 		else if (choose == L"8")
+		{
+
+		}
+		else if (choose == L"9")
 		{
 
 		}
