@@ -1,6 +1,7 @@
 #include "autorization.hpp"
 #include "account.hpp"
 #include "storage.hpp"
+#include "postavsik.hpp"
 
 void Start()
 {
@@ -12,6 +13,7 @@ void Start()
 			if (currentStatus == L"Super admin")
 			{
 				CreateStorage();
+				CreateStoragePostavsik();
 				SuperAdminMenu();
 			}
 			else if (currentStatus == L"admin")
@@ -126,7 +128,7 @@ void SuperAdminMenu()
 		}
 		else if (choose == L"9")
 		{
-
+			AddProductOtPostavsik();
 		}
 		else if (choose == L"0")
 		{

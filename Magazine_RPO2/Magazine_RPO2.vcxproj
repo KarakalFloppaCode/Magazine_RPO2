@@ -143,12 +143,14 @@
     <ClCompile Include="account.cpp" />
     <ClCompile Include="autorization.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="postavsik.cpp" />
     <ClCompile Include="serviseFunction.cpp" />
     <ClCompile Include="storage.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="account.hpp" />
     <ClInclude Include="autorization.hpp" />
+    <ClInclude Include="postavsik.hpp" />
     <ClInclude Include="sellings.hpp" />
     <ClInclude Include="serviseFunction.hpp" />
     <ClInclude Include="storage.hpp" />

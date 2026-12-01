@@ -2,6 +2,7 @@
 #include <fcntl.h> // _O_U16TEXT
 #include "autorization.hpp"
 
+
 /*
 		std::cout		std::wcout
 		char			wchar_t
@@ -32,6 +33,11 @@ int main()
 		delete[] nameArr;
 		delete[] countArr;
 		delete[] priceArr;
+	}
+
+	if (isStorageCreatedPostavsik)
+	{
+		delete[] countArrPostavsik;
 	}
 
 	return 0;

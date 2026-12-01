@@ -2,7 +2,7 @@
 #define _STORAGE_HPP_
 
 #include "account.hpp"
-
+#include "postavsik.hpp"
 
 extern size_t sizeSt;
 extern size_t* idArr;
